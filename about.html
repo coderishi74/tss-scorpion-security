@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About Us | The Scorpion Security Services</title>
+
+<!-- FAVICON -->
+<link rel="icon" type="image/png" href="assets/gallery/favicon.png">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ICONS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+/* ===== HEADER ===== */
+.main-header{
+  background:#081a2b;
+  padding:15px 0;
+}
+
+.header-container{
+  max-width:1200px;
+  margin:auto;
+  padding:0 20px;
+  display:flex;
+  align-items:center;
+}
+
+.header-container img{
+  height:55px;
+}
+
+.header-container span{
+  color:#fff;
+  font-size:20px;
+  font-weight:600;
+  margin-left:12px;
+}
+
+/* ===== PAGE HEADER ===== */
+.page-header{
+  background:linear-gradient(rgba(10,37,64,0.85), rgba(10,37,64,0.85)),
+             url("assets/about/about-security.jpg") center/cover no-repeat;
+  padding:90px 20px;
+  text-align:center;
+  color:#fff;
+}
+
+.page-header h1{
+  font-size:38px;
+  margin-bottom:10px;
+}
+
+.page-header p{
+  font-size:16px;
+  opacity:0.9;
+}
+
+/* ===== ABOUT PAGE ===== */
+.about-page{
+  padding:80px 20px;
+  background:#f8fafc;
+}
+
+.container{
+  max-width:1200px;
+  margin:auto;
+}
+
+.about-wrapper{
+  display:flex;
+  gap:50px;
+  align-items:center;
+}
+
+.about-text{
+  flex:1;
+}
+
+.about-text h2{
+  font-size:30px;
+  color:#0a2540;
+  margin-bottom:15px;
+}
+
+.about-text p{
+  font-size:16px;
+  color:#334155;
+  line-height:1.8;
+}
+
+.about-points{
+  list-style:none;
+  padding:0;
+  margin-top:20px;
+}
+
+.about-points li{
+  margin-bottom:10px;
+  font-size:15px;
+  color:#0a2540;
+}
+
+.about-points i{
+  color:#ff7a00;
+  margin-right:8px;
+}
+
+/* IMAGE */
+.about-image{
+  flex:1;
+}
+
+.about-image img{
+  width:100%;
+  border-radius:14px;
+  box-shadow:0 12px 35px rgba(0,0,0,0.15);
+}
+
+/* ===== FOOTER ===== */
+.site-footer{
+  background:#081a2b;
+  color:#cbd5e1;
+  text-align:center;
+  padding:30px 20px;
+  font-size:14px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .about-wrapper{
+    flex-direction:column;
+  }
+
+  .page-header h1{
+    font-size:28px;
+  }
+
+  .header-container span{
+    font-size:16px;
+  }
+}
+
+/* ===== NAVBAR WITH LOGO SIDE ALIGN ===== */
+.top-nav{
+  background:#081a2b;
+  position:relative;
+  top:0;
+  z-index:999;
+}
+
+.nav-container{
+  max-width:1200px;
+  margin:auto;
+  padding:12px 20px;
+  display:flex;
+  align-items:center;              /* SAME LINE */
+  justify-content:space-between;   /* logo left, links right */
+}
+
+/* LOGO */
+.nav-logo img{
+  height: 150px;
+  width:auto;
+  display:block;
+}
+
+/* LINKS */
+.nav-links{
+  list-style:none;
+  display:flex;
+  gap:30px;
+  margin:0;
+  padding:0;
+}
+
+.nav-links a{
+  color:#ffffff;
+  text-decoration:none;
+  font-size:15px;
+  font-weight:600;
+  position:relative;
+  transition:0.3s ease;
+}
+
+/* UNDERLINE ANIMATION */
+.nav-links a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-6px;
+  width:0;
+  height:2px;
+  background:#ff7a00;
+  transition:0.3s ease;
+}
+
+.nav-links a:hover{
+  color:#ff7a00;
+}
+
+.nav-links a:hover::after{
+  width:100%;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+  .nav-logo img{
+    height:36px;
+  }
+
+  .nav-links{
+    gap:18px;
+  }
+
+  .nav-links a{
+    font-size:14px;
+  }
+}
+
+
+</style>
+</head>
+<!-- ===== TOP NAVBAR (LOGO + LINKS SIDE BY SIDE) ===== -->
+<nav class="top-nav">
+  <div class="nav-container">
+
+    <!-- LEFT: LOGO -->
+    <div class="nav-logo">
+      <img src="assets/gallery/logo.png" alt="The Scorpion Security Services">
+    </div>
+
+    <!-- RIGHT: LINKS -->
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#contact">Contact Us</a></li>
+    </ul>
+
+  </div>
+</nav>
+
+
+<body>
+
+
+<!-- ===== PAGE HEADER ===== -->
+<section class="page-header">
+  <h1>About Our Organization</h1>
+  <p>Trusted & Professional Security Services</p>
+</section>
+
+<!-- ===== ABOUT CONTENT ===== -->
+<section class="about-page">
+  <div class="container">
+
+    <div class="about-wrapper">
+
+      <div class="about-text">
+        <h2>Who We Are</h2>
+        <p>
+          The Scorpion Security Services is a professionally managed security
+          organization based in Dehradun, Uttarakhand. We specialize in
+          providing trained, disciplined, and reliable security personnel
+          for residential, corporate, commercial, and industrial sectors.
+        </p>
+
+        <p>
+          Our organization is driven by values of integrity, vigilance,
+          and commitment. We focus on risk prevention, quick response,
+          and complete customer satisfaction through modern security practices.
+        </p>
+
+        <ul class="about-points">
+          <li><i class="fa-solid fa-shield-halved"></i> Licensed & Verified Security Staff</li>
+          <li><i class="fa-solid fa-clock"></i> 24×7 Operations & Monitoring</li>
+          <li><i class="fa-solid fa-users"></i> Experienced Management Team</li>
+          <li><i class="fa-solid fa-building"></i> Corporate & Industrial Expertise</li>
+        </ul>
+      </div>
+
+      <div class="about-image">
+        <img src="assets/gallery/Security Services.png" alt="Security Services">
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  © 2026 The Scorpion Security Services | All Rights Reserved
+</footer>
+
+</body>
+</html>

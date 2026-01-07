@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Scorpion Security Services | Professional Security Services</title>
+<link rel="icon" type="image/png" href="assets/gallery/favicon.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The Scorpion Security Services – Professional guarding and security services in Dehradun, Uttarakhand">
+
+<style>
+/* ===== RESET ===== */
+*{margin:0;padding:0;box-sizing:border-box}
+
+/* ===== BASE ===== */
+body{
+  font-family: Inter, system-ui, Arial, sans-serif;
+  color:#1f2937;
+  background:#ffffff;
+  line-height:1.65;
+}
+a{text-decoration:none}
+.container{width:90%;max-width:1200px;margin:auto}
+
+/* ===== HEADER ===== */
+header{
+  background:#0b1c2d;
+  border-bottom:1px solid #1f2f46;
+}
+.nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:16px 0;
+}
+.logo{
+  font-size:20px;
+  font-weight:700;
+  color:#ffffff;
+  
+}
+.logo span{color:#f97316}
+nav a{
+  color:#cbd5e1;
+  margin-left:22px;
+  font-size:15px;
+}
+
+/* ===== HERO ===== */
+.hero{
+  background:#0b1c2d;
+  color:#ffffff;
+  padding:80px 0;
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:1.2fr 0.8fr;
+  gap:50px;
+}
+.hero h1{
+  font-size:38px;
+  line-height:1.2;
+}
+.hero p{
+  margin-top:18px;
+  color:#cbd5e1;
+}
+.hero-actions{margin-top:30px}
+.btn{
+  display:inline-block;
+  padding:12px 26px;
+  font-weight:600;
+  border-radius:4px;
+  margin-right:12px;
+}
+.primary{background:#f97316;color:#000}
+.outline{border:1px solid #f97316;color:#f97316}
+.hero-box{
+  background:#111827;
+  padding:30px;
+  border-left:4px solid #f97316;
+}
+.hero-box ul{list-style:none}
+.hero-box li{margin-bottom:12px}
+
+/* ===== SECTIONS ===== */
+.section{padding:70px 0}
+.section h2{
+  font-size:28px;
+  margin-bottom:35px;
+  color:#0b1c2d;
+}
+
+/* ===== SERVICES ===== */
+.service-list div{
+  border-top:1px solid #e5e7eb;
+  padding:22px 0;
+}
+.service-list h3{color:#0b1c2d}
+
+/* ===== INDUSTRIES ===== */
+.grey{background:#f1f5f9}
+.industry-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:16px;
+}
+.industry-grid span{
+  background:#ffffff;
+  padding:14px;
+  border:1px solid #e5e7eb;
+  font-weight:600;
+}
+
+/* ===== CLIENTS ===== */
+.clients-section{
+  background:#ffffff;
+  padding:80px 0;
+}
+.clients-title{
+  text-align:center;
+  font-weight:700;
+  letter-spacing:1.5px;
+  border:3px solid #f97316;
+  display:inline-block;
+  padding:12px 35px;
+  margin:0 auto 50px;
+  color:#111827;
+}
+.clients-text-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:26px;
+  text-align:center;
+}
+.clients-text-grid span{
+  padding:14px;
+  border:1px solid #e5e7eb;
+  font-weight:600;
+  background:#f9fafb;
+}
+
+/* ===== FOOTER ===== */
+.site-footer{
+  background:#081a33;
+  color:#cbd5e1;
+  padding-top:60px;
+}
+.footer-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:40px;
+}
+.site-footer h3,
+.site-footer h4{
+  color:#ffffff;
+  margin-bottom:14px;
+}
+.site-footer ul{list-style:none}
+.site-footer ul li{margin-bottom:8px}
+.site-footer a{color:#cbd5e1}
+.site-footer input,
+.site-footer textarea{
+  width:100%;
+  padding:8px;
+  margin-bottom:10px;
+  background:#0f2547;
+  border:none;
+  color:#ffffff;
+}
+.site-footer button{
+  background:#f97316;
+  border:none;
+  padding:8px 18px;
+  font-weight:600;
+  cursor:pointer;
+}
+.footer-bottom{
+  border-top:1px solid #1f3b63;
+  margin-top:40px;
+  padding:15px;
+  text-align:center;
+  font-size:14px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+}
+
+/* ===== AUTO SCROLL GALLERY ===== */
+.gallery-section{
+  background:#0b1c2d;
+  padding:40px 0;
+  overflow:hidden;
+}
+
+.gallery-track{
+  display:flex;
+  gap:20px;
+  width:max-content;
+  animation: scrollGallery 25s linear infinite;
+}
+
+.gallery-track img{
+  width:280px;
+  height:180px;
+  object-fit:cover;
+  border-radius:6px;
+  border:3px solid #f97316;
+  background:#000;
+}
+
+/* pause on hover */
+.gallery-section:hover .gallery-track{
+  animation-play-state: paused;
+}
+
+@keyframes scrollGallery{
+  from{
+    transform: translateX(0);
+  }
+  to{
+    transform: translateX(-50%);
+  }
+}
+
+/* ===== SERVICES SECTION ===== */
+.services-section{
+  padding:70px 0;
+  background:
+    linear-gradient(rgba(10,37,64,0.85), rgba(10,37,64,0.85)),
+    url("../images/security-bg.jpg") center/cover no-repeat;
+}
+
+.services-section h2{
+  text-align:center;
+  color:#fff;
+  font-size:34px;
+  margin-bottom:50px;
+}
+
+.service-list{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:25px;
+}
+
+.service-box{
+  background:#ffffff;
+  padding:35px 20px;
+  text-align:center;
+  border-radius:10px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.15);
+  transition:0.4s ease;
+  cursor:pointer;
+}
+
+.service-box i{
+  font-size:42px;
+  color:#ff7a00;
+  margin-bottom:15px;
+}
+
+.service-box h3{
+  font-size:18px;
+  color:#0a2540;
+  margin:0;
+}
+
+/* HOVER ANIMATION */
+.service-box:hover{
+  transform:translateY(-10px) scale(1.03);
+  background:#ff7a00;
+}
+
+.service-box:hover i,
+.service-box:hover h3{
+  color:#fff;
+}
+/* ===== CLIENTS SECTION ===== */
+.clients-section{
+  background:#f5f7fa;
+  padding:60px 0;
+  overflow:hidden;
+}
+
+.clients-title{
+  display:inline-block;          /* box ko content ke size ka banata hai */
+  margin:0 auto 40px;            /* center + bottom space */
+  padding:12px 30px;
+  font-size:32px;
+  font-weight:700;
+  color:#fff;          /* blue bg */
+  border:2px solid #ff7a00;      /* orange border */
+  text-align:center;
+}
+
+
+/* MARQUEE AREA */
+.clients-marquee{
+  width:100%;
+  overflow:hidden;
+  position:relative;
+}
+
+/* TRACK */
+.clients-track{
+  display:flex;
+  gap:40px;
+  width:max-content;
+  animation: scrollClients 35s linear infinite;
+}
+
+/* CLIENT BOX */
+.client-box{
+  min-width:180px;
+  background:#fff;
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.1);
+  text-align:center;
+  transition:0.3s ease;
+}
+
+.client-box img{
+  max-width:120px;
+  height:auto;
+  margin-bottom:12px;
+  object-fit:contain;
+}
+
+.client-box span{
+  display:block;
+  font-size:14px;
+  color:#0a2540;
+  font-weight:600;
+  line-height:1.4;
+}
+
+/* HOVER EFFECT */
+.client-box:hover{
+  transform:translateY(-8px);
+  box-shadow:0 12px 35px rgba(0,0,0,0.15);
+}
+
+/* INFINITE SCROLL ANIMATION */
+@keyframes scrollClients{
+  from{
+    transform:translateX(0);
+  }
+  to{
+    transform:translateX(-50%);
+  }
+}
+
+/* PAUSE ON HOVER */
+.clients-marquee:hover .clients-track{
+  animation-play-state:paused;
+}
+
+/* RESPONSIVE */
+@media (max-width:768px){
+  .clients-title{
+    font-size:24px;
+  }
+
+  .client-box{
+    min-width:150px;
+    padding:15px;
+  }
+
+  .client-box img{
+    max-width:100px;
+  }
+}
+
+/* ===== INDUSTRIES WE SERVE ===== */
+.industries-section{
+  background:#ffffff;
+  padding:60px 0;
+  overflow:hidden;
+}
+
+.industries-title{
+  text-align:center;
+  font-size:32px;
+  color:#0a2540;
+  margin-bottom:40px;
+  font-weight:700;
+  letter-spacing:1px;
+}
+
+/* MARQUEE */
+.industries-marquee{
+  width:100%;
+  overflow:hidden;
+  position:relative;
+}
+
+/* TRACK */
+.industries-track{
+  display:flex;
+  gap:30px;
+  width:max-content;
+  animation: scrollIndustries 30s linear infinite;
+}
+
+/* INDUSTRY BOX */
+.industry-box{
+  min-width:260px;
+  padding:22px 30px;
+  background:#f5f7fa;
+  color:#0a2540;
+  font-size:16px;
+  font-weight:600;
+  text-align:center;
+  border-radius:50px;
+  border-left:5px solid #ff7a00;
+  box-shadow:0 6px 20px rgba(0,0,0,0.08);
+  transition:0.3s ease;
+  cursor:default;
+}
+
+/* HOVER EFFECT */
+.industry-box:hover{
+  background:#ff7a00;
+  color:#fff;
+  transform:translateY(-6px);
+}
+
+/* INFINITE SCROLL */
+@keyframes scrollIndustries{
+  from{
+    transform:translateX(0);
+  }
+  to{
+    transform:translateX(-50%);
+  }
+}
+
+/* PAUSE ON HOVER */
+.industries-marquee:hover .industries-track{
+  animation-play-state:paused;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .industries-title{
+    font-size:24px;
+  }
+
+  .industry-box{
+    min-width:220px;
+    font-size:14px;
+    padding:18px 22px;
+  }
+}
+
+/* ===== FOOTER ===== */
+.site-footer{
+  background:#0a2540;
+  color:#fff;
+  text-align:center;
+  padding:50px 20px 25px;
+}
+
+/* OWNER BOX */
+.footer-owner{
+  margin-bottom:25px;
+}
+
+.footer-owner img{
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  object-fit:cover;
+  border:4px solid #ff7a00;
+  margin-bottom:12px;
+}
+
+.footer-owner h4{
+  font-size:18px;
+  margin:5px 0;
+  font-weight:600;
+}
+
+.footer-owner span{
+  font-size:14px;
+  color:#cbd5e1;
+}
+
+/* COPYRIGHT */
+.footer-copy{
+  font-size:13px;
+  color:#cbd5e1;
+  border-top:1px solid rgba(255,255,255,0.15);
+  padding-top:15px;
+}
+
+/* ===== HEADER / NAVBAR ===== */
+.main-header{
+  background:#081a2b;
+  padding:18px 0;
+  border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+.nav-container{
+  max-width:1200px;
+  margin:auto;
+  padding:0 20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+/* LOGO */
+.logo{
+  color:#fff;
+  font-size:22px;
+  font-weight:700;
+}
+
+.logo span{
+  color:#ff7a00;
+}
+
+/* MENU */
+.nav-menu{
+  list-style:none;
+  display:flex;
+  gap:30px;
+  margin:0;
+  padding:0;
+}
+
+.nav-menu li{
+  margin:0;
+}
+
+.nav-menu a{
+  text-decoration:none;
+  color:#e5e7eb;
+  font-size:15px;
+  font-weight:500;
+  transition:0.3s ease;
+}
+
+.nav-menu a:hover{
+  color:#ff7a00;
+}
+
+/* ACTIVE PAGE */
+.nav-menu a.active{
+  color:#ff7a00;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .nav-menu{
+    gap:18px;
+    font-size:14px;
+  }
+
+  .logo{
+    font-size:18px;
+  }
+}
+
+/* ===== LOGO IMAGE ===== */
+.logo img{
+  height: 150px;
+  width:auto;
+  display:block;
+}
+
+/* ===== WHATSAPP FLOAT ===== */
+.whatsapp-float{
+  position:fixed;
+  bottom:20px;
+  left:20px;
+  background:#25D366;
+  color:#fff;
+  padding:12px 18px;
+  border-radius:30px;
+  text-decoration:none;
+  font-size:14px;
+  font-weight:600;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.2);
+  z-index:9999;
+}
+
+.whatsapp-float i{
+  font-size:20px;
+}
+
+/* ===== CALL FLOAT ===== */
+.call-float{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#e53935;
+  color:#fff;
+  padding:12px 18px;
+  border-radius:30px;
+  text-decoration:none;
+  font-size:14px;
+  font-weight:600;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.2);
+  z-index:9999;
+}
+
+.call-float i{
+  font-size:18px;
+}
+
+/* HOVER EFFECT */
+.whatsapp-float:hover,
+.call-float:hover{
+  opacity:0.9;
+  transform:translateY(-2px);
+}
+
+/* ===== FOLLOW US SECTION ===== */
+.follow-section{
+  background:#0a2540;
+  color:#fff;
+  text-align:center;
+  padding:60px 20px;
+}
+
+.follow-section h2{
+  font-size:32px;
+  margin-bottom:10px;
+}
+
+.follow-section p{
+  font-size:15px;
+  color:#cbd5e1;
+  margin-bottom:30px;
+}
+
+/* SOCIAL ICONS */
+.social-links{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+}
+
+.social-links a{
+  width:55px;
+  height:55px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:22px;
+  color:#fff;
+  text-decoration:none;
+  transition:0.3s ease;
+  box-shadow:0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* BRAND COLORS */
+.social-links .facebook{ background:#1877f2; }
+.social-links .instagram{ background:#e1306c; }
+.social-links .twitter{ background:#000000; }
+.social-links .linkedin{ background:#0a66c2; }
+
+/* HOVER */
+.social-links a:hover{
+  transform:translateY(-6px) scale(1.05);
+}
+
+/* MOBILE */
+@media(max-width:600px){
+  .follow-section h2{
+    font-size:26px;
+  }
+
+  .social-links{
+    gap:15px;
+  }
+
+  .social-links a{
+    width:48px;
+    height:48px;
+    font-size:20px;
+  }
+}
+
+
+
+
+
+
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <header class="main-header">
+  <div class="nav-container">
+
+    <div class="logo">
+  <img src="assets/gallery/logo.png" alt="The Scorpion Security Services">
+</div>
+
+
+    <nav>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+  </div>
+</header>
+
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <h1>Professional Security Services<br>for Corporate & Residential Clients</h1>
+      <p>
+        Disciplined guarding, surveillance and risk-managed
+        security solutions across Dehradun and Uttarakhand.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn primary">Request Consultation</a>
+        <a href="tel:919897333353" class="btn outline">Call Now</a>
+      </div>
+    </div>
+    <div class="hero-box">
+      <ul>
+        <li>✔ Verified & Trained Personnel</li>
+        <li>✔ 24×7 Operational Support</li>
+        <li>✔ Local Command Supervision</li>
+        <li>✔ Transparent Compliance</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<section class="gallery-section">
+  <div class="gallery-track">
+    <img src="assets/gallery/AdobeStock_1625197699_Preview.jpg" alt="Security Guard">
+    <img src="assets/gallery/AdobeStock_639579683_Preview.jpg" alt="CCTV Surveillance">
+    <img src="assets/gallery/AdobeStock_746642928_Preview.jpg" alt="Event Security">
+    <img src="assets/gallery/AdobeStock_817009213_Preview.jpg" alt="Corporate Security">
+
+    <!-- 🔁 repeat images for smooth loop -->
+    <img src="assets/gallery/AdobeStock_1625197699_Preview.jpg" alt="Security Guard">
+    <img src="assets/gallery/AdobeStock_639579683_Preview.jpg" alt="CCTV Surveillance">
+    <img src="assets/gallery/AdobeStock_746642928_Preview.jpg" alt="Event Security">
+    <img src="assets/gallery/AdobeStock_817009213_Preview.jpg" alt="Corporate Security">
+  </div>
+</section>
+
+<section id="services" class="services-section">
+  <div class="container">
+    <h2>Deals In</h2>
+
+    <div class="service-list">
+
+      <div class="service-box">
+        <i class="fa-solid fa-id-card"></i>
+        <h3>Identity First Security</h3>
+      </div>
+
+      <div class="service-box">
+        <i class="fa-solid fa-building-shield"></i>
+        <h3>Corporate Security</h3>
+      </div>
+
+      <div class="service-box">
+        <i class="fa-solid fa-industry"></i>
+        <h3>Industrial Security</h3>
+      </div>
+
+      <div class="service-box">
+        <i class="fa-solid fa-building-columns"></i>
+        <h3>Bank Security</h3>
+      </div>
+
+      <div class="service-box">
+        <i class="fa-solid fa-calendar-check"></i>
+        <h3>Event Security</h3>
+      </div>
+
+      <div class="service-box">
+        <i class="fa-solid fa-user-shield"></i>
+        <h3>Private Security</h3>
+      </div>
+
+      <div class="service-box">
+        <i class="fa-solid fa-scale-balanced"></i>
+        <h3>Court Escorts</h3>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<section class="industries-section">
+  <h2 class="industries-title">Industries We Serve</h2>
+
+  <div class="industries-marquee">
+    <div class="industries-track">
+
+      <div class="industry-box">Corporate Offices</div>
+      <div class="industry-box">Residential Societies</div>
+      <div class="industry-box">Hotels & Events</div>
+      <div class="industry-box">Educational Institutions</div>
+      <div class="industry-box">Retail & Commercial Spaces</div>
+      <div class="industry-box">Industrial Units</div>
+
+      <!-- DUPLICATE (infinite loop ke liye) -->
+      <div class="industry-box">Corporate Offices</div>
+      <div class="industry-box">Residential Societies</div>
+      <div class="industry-box">Hotels & Events</div>
+      <div class="industry-box">Educational Institutions</div>
+      <div class="industry-box">Retail & Commercial Spaces</div>
+      <div class="industry-box">Industrial Units</div>
+
+    </div>
+  </div>
+</section>
+
+
+<div style="text-align:center;">
+  <h2 class="clients-title">OUR PRESTIGIOUS CLIENTS</h2>
+</div>
+
+  <div class="clients-marquee">
+    <div class="clients-track">
+
+      <!-- CLIENT -->
+      <div class="client-box">
+        <img src="assets/client/shiv.jpg" alt="Shiv Kedar Hotel">
+        <span>Shiv Kedar Hotel</span>
+      </div>
+
+      <div class="client-box">
+        <img src="assets/client/state.jpg" alt="State Health Authority">
+        <span>State Health Authority</span>
+      </div>
+
+      <div class="client-box">
+        <img src="assets/client/astely.jpg" alt="Astley Hall Dehradun">
+        <span>Astley Hall – Dehradun</span>
+      </div>
+
+      <div class="client-box">
+        <img src="assets/client/tan.jpg" alt="Tanishq Jewellery">
+        <span>Tanishq Jewellery – Dehradun</span>
+      </div>
+
+      <div class="client-box">
+        <img src="assets/client/himalayan-view-hotel.jpg" alt="Himalaya Hotel">
+        <span>HIMALAYA Hotel</span>
+      </div>
+
+      <div class="client-box">
+        <img src="assets/client/Pacific.jpg" alt="Pacific Mall">
+        <span>Pacific Mall – Dehradun</span>
+      </div>
+
+      <!-- DUPLICATE (infinite loop ke liye) -->
+      <div class="client-box">
+        <img src="assets/client/shiv.jpg">
+        <span>Shiv Kedar Hotel</span>
+      </div>
+
+      <div class="client-box">
+        <img src="assets/client/state.jpg">
+        <span>State Health Authority</span>
+      </div>
+
+      <div class="client-box">
+        <img src="assets/client/astely.jpg">
+        <span>Astley Hall – Dehradun</span>
+      </div>
+
+      <div class="client-box">
+        <img src="assets/client/tan.jpg">
+        <span>Tanishq Jewellery – Dehradun</span>
+      </div>
+
+      <div class="client-box">
+        <img src="assets/client/himalayan-view-hotel.jpg">
+        <span>HIMALAYA Hotel</span>
+      </div>
+
+      <div class="client-box">
+        <img src="assets/client/Pacific.jpg">
+        <span>Pacific Mall – Dehradun</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer id="contact" class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>The Scorpion Security Services</h3>
+      <p>
+        Professionally managed security services company
+        based in Dehradun, Uttarakhand.
+      </p>
+    </div>
+
+    
+
+   <section class="contact-section">
+  <h2>Request a Free Security Consultation</h2>
+
+  <form id="whatsappForm">
+  <input type="text" id="w_name" placeholder="Full Name" required>
+  <input type="tel" id="w_phone" placeholder="Mobile Number" required>
+  <textarea id="w_message" placeholder="Your Requirement"></textarea>
+  <button type="submit">Submit</button>
+</form>
+
+</section>
+
+
+    <div>
+      <h4>Office</h4>
+      <p>
+        Danda Khudanewala, upstaires Post Office, 50mtr. ahead
+        IT Park, Sahastradhara Road, 
+        Dehradun, Uttarakhand<br>
+        Phone: 919897333353, 9458988771<br>
+        Email: Thescorpionservices@gmail.com
+      </p>
+    </div>
+  </div>
+
+
+ <footer class="site-footer">
+
+  <div class="footer-owner">
+    <img src="assets/owner/owner.jpg" alt="Owner Photo">
+    <h4>Mr. Vijay Singh Tomar</h4>
+    <span>Founder & Managing Director</span>
+  </div>
+
+  <p class="footer-copy">
+    © 2026 The Scorpion Security Services | All Rights Reserved
+  </p>
+
+  <section class="follow-section">
+  <div class="container">
+    <h2>Follow Us</h2>
+    <p>Stay connected with The Scorpion Security Services</p>
+
+    <div class="social-links">
+      <a href="#" target="_blank" class="facebook">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+
+      <a href="#" target="_blank" class="instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+
+      <a href="#" target="_blank" class="twitter">
+        <i class="fab fa-x-twitter"></i>
+      </a>
+
+      <a href="#" target="_blank" class="linkedin">
+        <i class="fab fa-linkedin-in"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  var form = document.getElementById("whatsappForm");
+  if(!form) return;
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+
+    var name = document.getElementById("w_name").value.trim();
+    var phone = document.getElementById("w_phone").value.trim();
+    var message = document.getElementById("w_message").value.trim();
+
+    if(name === "" || phone === ""){
+      alert("Please fill name and phone");
+      return;
+    }
+
+    var whatsappNumber = "919897333353"; // ✅ correct format
+
+    var text = 
+      "New Consultation Request\n\n" +
+      "Name: " + name + "\n" +
+      "Phone: " + phone + "\n" +
+      "Message: " + message;
+
+    var url = "https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(text);
+
+    window.location.href = url; // 🔥 popup block issue fix
+  });
+
+});
+</script>
+
+<!-- ===== WHATSAPP BUTTON ===== -->
+<a href="https://wa.me/919897333353" 
+   class="whatsapp-float" 
+   target="_blank"
+   title="WhatsApp Us">
+   <i class="fab fa-whatsapp"></i> WhatsApp Us
+</a>
+
+<!-- ===== CALL BUTTON ===== -->
+<a href="tel:+919897333353" 
+   class="call-float" 
+   title="Call Us">
+   <i class="fas fa-phone-alt"></i> Call Us
+</a>
+
+</body>
+</html>
